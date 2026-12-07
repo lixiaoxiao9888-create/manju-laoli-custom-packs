@@ -82,3 +82,22 @@ xiaosuji-aesthetic-asset-storyboard/
 ## 📄 License
 
 [MIT](./LICENSE) · 供创作与学习使用；输出内容须自行遵守所在平台的内容规范与素材授权要求。
+
+---
+
+## 🇬🇧 English Overview
+
+A female-oriented, aesthetic, high-atmosphere **asset + storyboard prompt system** with **no screenwriting layer**: it never writes or rewrites the story — it turns an existing novel chapter, script or storyboard into (1) one universal asset prompt per asset and (2) feed-ready 16:9 storyboard prompts.
+
+**Locked at build time**
+
+- Aspect: 16:9 · Model: Seedance 2.5 (≤30 s) / 2.0 (≤15 s, split from the 2.5 master)
+- Style channel C: 5500 K clear noon light `#FAF8F2` / `#DBDCD4` + cool grey shadows `#232324`, 1:5 contrast
+- Composition: single-subject only; no off-screen characters may be named
+- Asset prompts: one code block per asset, built-in five-colour HEX card, reusable across GPT-image / MJ / Jimeng
+- Five scene light recipes (G1–G5) · one-wind-per-scene in four strengths · 3-D dynamic camera ≥75–85%
+- Anti-blooper base: G7 per-segment mount table, G8 cross-segment handoff, C1–C87 in-pack criteria
+
+**Install**: copy the folder into your skills directory as `xiaosuji-aesthetic-asset-storyboard`.
+
+**Package**: pure rule pack — Markdown only, no scripts, no samples, no credentials. **License**: MIT.

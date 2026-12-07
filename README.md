@@ -74,3 +74,63 @@ manju-laoli-custom-packs/
 ## 📄 License
 
 [MIT](./LICENSE)
+
+---
+
+<div align="center">
+
+# 🇬🇧 English
+
+## Manju Laoli · Custom Skill Duo
+
+**Two custom-built skill packs in one repository** — Korean-cinematic full pipeline ｜ Xiaosuji aesthetic asset & storyboard
+
+</div>
+
+> Both packs are **pure rule packs** — Markdown rules, indexes and criteria only: no scripts, no sample scripts, no credentials. They are independent; install one or both.
+
+### 📦 Which pack?
+
+| | 🎥 Korean-Cinematic Full Pipeline | 🌸 Xiaosuji Aesthetic Asset & Storyboard |
+|:---|:---|:---|
+| **Folder** | `short-drama-director-custom/` | `xiaosuji-aesthetic-asset-storyboard/` |
+| **Version** | V6.9.8-CUSTOM v4.3.4 | V1.3.0 |
+| **Scope** | Full pipeline: script → assets → storyboard → native chunked feed prompts → QC | **No screenwriting layer**: asset prompts + storyboard feed prompts only |
+| **Style** | Korean live-action portrait · ARRI ALEXA LF look · eight-panel character sheets | Female-oriented aesthetic · Channel C five-colour light lock |
+| **Model / ratio** | Seedance 2.5 · 16:9 (both fixed at build time) | Seedance 2.5 (≤30 s) / 2.0 (≤15 s) · 16:9 |
+| **QC** | P0–P5 flow + K1–K16 output checks | C1–C87 in-pack criteria |
+| **Best for** | Building an episode from scratch with a Korean-film look | You already have a script or novel and only need aesthetic assets + storyboard |
+
+**One-line pick**
+- Starting from zero and want a Korean cinematic look → **Korean-Cinematic Full Pipeline**
+- Already have the text and only need the Xiaosuji aesthetic look on screen → **Xiaosuji Aesthetic Asset & Storyboard**
+
+### ⚙️ Install
+
+```bash
+# Korean-cinematic full pipeline (id short-drama-director-custom; does not overwrite short-drama-director)
+C:/Users/<you>/.workbuddy/skills/short-drama-director-custom/
+
+# Xiaosuji aesthetic asset & storyboard
+C:/Users/<you>/.workbuddy/skills/xiaosuji-aesthetic-asset-storyboard/
+```
+
+> Extract with Explorer / 7-Zip / Bandizip — Git Bash's bundled `unzip` ignores the UTF-8 filename flag and mangles Chinese names.
+
+### 🗂 Layout
+
+```
+manju-laoli-custom-packs/
+├── README.md
+├── LICENSE
+├── short-drama-director-custom/          # 41 files · Korean-cinematic full pipeline
+└── xiaosuji-aesthetic-asset-storyboard/  # 32 files · Xiaosuji aesthetic assets & storyboard
+```
+
+### 🧾 Package statement
+
+Both packs are pure rule packs: no executable scripts, no sample scripts, no credentials, no third-party assets. Character and scene reference images are AI/CG generated — no real-person footage is used. Output must comply with your platform's content policies and asset licences.
+
+### 📄 License
+
+MIT

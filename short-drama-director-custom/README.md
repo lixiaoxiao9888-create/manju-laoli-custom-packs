@@ -106,3 +106,21 @@ short-drama-director-custom/
 ## 📄 License
 
 [MIT](./LICENSE) · 供创作学习使用；输出内容须自行遵守所在平台的内容规范与素材授权要求。
+
+---
+
+## 🇬🇧 English Overview
+
+A Korean-cinematic, live-action-portrait director system **for Seedance 2.5 at 16:9 only** — script → eight-panel character / cinematic scene / grey-background prop assets → dynamic light-and-wind storyboard → native chunked feed prompts → K1–K16 output checks.
+
+**Locked at build time**
+
+- Model: Seedance 2.5 (only) · Aspect: 16:9 (only)
+- Look: ARRI ALEXA LF + Cooke S4/i + Kodak VISION3 · 24 fps 1/48 · low-saturation ink-teal / grey-green / charcoal · no BGM, no subtitles
+- Character sheets: eight-panel (front/side/back full-body with head + makeup / side profile with hair ornament / back of bun / eyes / footwear), grey background, no text
+- Segment: 25–30 s · 10–15 shots per segment · ≤6 s per shot
+- Seams: hard camera cut only (different camera position or shot size, no axis crossing)
+
+**Install**: copy the folder into your skills directory as `short-drama-director-custom`; it coexists with `short-drama-director`.
+
+**Package**: pure rule pack — Markdown only, no scripts, no samples, no credentials. **License**: MIT.
